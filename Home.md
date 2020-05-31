@@ -54,13 +54,13 @@ DuerOS内部，面向用户体验的一套技能分类标准。DuerOS技能分�
                 在DBP平台完成交互模型配置
             </td>
             <td>
-               <div>维护简单，不依赖App发版</div>
-               <div>功能丰富，支持自定义词典，槽位</div>
-               <div>与DuerOS深度融合，交互体验更好</div>
+               <div>1.维护简单，不依赖App发版</div>
+               <div>2.功能丰富，支持自定义词典，槽位</div>
+               <div>3.与DuerOS深度融合，交互体验更好</div>
             </td>
             <td>
-                <div>Application作用域，无法根据页面动态切换</div>
-                <div>无法根据业务逻辑动态配置</div></td>
+                <div>1.Application作用域，无法根据页面动态切换</div>
+                <div>2.无法根据业务逻辑动态配置</div></td>
             <td>
                 复杂语音交互场景，查询某地天气等等
              </td>
